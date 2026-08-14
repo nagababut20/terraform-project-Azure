@@ -34,3 +34,19 @@
 11. `terraform destroy -auto-approve` # Destroys all resources.
 
 12. Terraform variable declaration and Terraform tfvars.
+
+
+# Terraform Class-2 Topics:
+
+13. Access existing KeyVault using data sources.
+
+14. Deploy NSG and Virtual Machines.
+
+15. Understand Terraform LifeCycle Policies.
+
+16. Terraform Functions
+    - Count
+    - Length
+    - map
+    - lookup
+    - condition
